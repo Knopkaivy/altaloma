@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@100..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <title>Altaloma</title>
+</head>
+<body>
+
+  <!-- NAVIGATION -->
+  <nav>
+    <a class="logo" href="#">Alta Loma</a>
+    <ul class="nav-links">
+      <li><a href="#">Shop</a></li>
+      <li><a href="#">Journal</a></li>
+      <li><a href="#">About</a></li>
+      <li><a href="#">Contact</a></li>
+    </ul>
+    <button id="theme-toggle">☾ Dark</button>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero__heading-container">
+        <h1>Soap for<span>every body</span></h1>
+        <a class="btn" href="#">shop now</a>
+    </div>
+    <div class="hero__image-container">
+        <img src="./Images/Natural+Soap+And+Bath+Bomb.webp" alt="" aria-hidden="true">
+    </div>
+  </section>
+
+  <!-- SHOP -->
+  <section class="shop">
+      <h2>Shop our favorite soaps</h2>
+      <div class="shop__cards-container">
+        <div class="card">
+            <div class="card__image-container">
+                <img src="./Images/5.webp" alt="product image">
+            </div>
+          <h3>Eucalyptus and Citrus</h3>
+          <p>$12.00</p>
+          <div class="card__button-container">
+              <div class="card__input-container">
+                <button class="card__input-btn">-</button>
+                <input id="quantity-1" type="number" min="1" max="100" value="1" class="card__input"/>
+                <button class="card__input-btn">+</button>
+              </div>
+              <button class="btn" >add to cart</button>
+          </div>
+        </div>
+        <div class="card">
+            <div class="card__image-container">
+                <img src="./Images/1.webp" alt="product image">
+            </div>
+          <h3>Sage and Cedarwood</h3>
+          <p>$12.00</p>
+            <div class="card__button-container">
+              <div class="card__input-container">
+                <button class="card__input-btn">-</button>
+                <input id="quantity-2" type="number" min="1" max="100" value="1" class="card__input"/>
+                <button class="card__input-btn">+</button>
+              </div>
+              <button class="btn" >add to cart</button>
+          </div>
+        </div>
+        <div class="card">
+            <div class="card__image-container">
+                <img src="./Images/6.webp" alt="product image">
+            </div>
+          <h3>Sandalwood and Rose</h3>
+          <p>$12.00</p>
+            <div class="card__button-container">
+              <div class="card__input-container">
+                <button class="card__input-btn">-</button>
+                <input id="quantity-3" type="number" min="1" max="100" value="1" class="card__input"/>
+                <button class="card__input-btn">+</button>
+              </div>
+              <button class="btn" >add to cart</button>
+          </div>
+        </div>
+      </div>
+  </section>
+  <section class="ingredients">
+    <div class="ingredients__main-container">
+      <div class="ingredients__image-container">
+        <img src="./Images/ingredients.webp" alt="" aria-hidden="true">
+      </div>
+      <div class="ingredients__main-content">
+        <h2>Made to be <span>absorbed</span></h2>
+        <p>Ingredients derived from nature and for the benefit of your body. </p>
+        <a href="#">Learn More</a>
+      </div>
+    </div>
+    <div class="ingredients__secondary-container">
+      <h2>Forever & Always</h2>
+      <div class="ingredients__cards-container">
+        <div class="ingredients__card">
+          <h3>Pure Ingredients</h3>
+          <p>Don’t worry about sounding professional. Sound like you. There are over 1.5 billion websites out there do.</p>
+        </div>
+        <div class="ingredients__card">
+          <h3>Small Batch</h3>
+          <p>Don’t worry about sounding professional. Sound like you. There are over 1.5 billion websites out there do.</p>
+        </div>
+        <div class="ingredients__card">
+          <h3>Cruelty Free</h3>
+          <p>Don’t worry about sounding professional. Sound like you. There are over 1.5 billion websites out there do.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="blog">
+    <div class="blog__container">
+      <div class="blog__description-container">
+        <p>It all begins with an idea. Maybe you want to launch a business. Maybe you want to turn a hobby into something more. </p>
+        <button class="btn" >all posts</button>
+      </div>
+      <div class="blog__posts-container">
+        <div class="blog__post">
+          <div class="blog__post-image-container">
+            <img src="./Images/8.webp" alt="" aria-hidden="true">
+          </div>
+          <p>My soap making process</p>
+        </div>
+        <div class="blog__post">
+          <div class="blog__post-image-container">
+            <img src="./Images/14.webp" alt="" aria-hidden="true">
+          </div>
+          <p>Introducing our new Rose Geranium Facial Serum</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="footer">
+    <div class="footer__social">
+      <div class="footer__image-container">
+        <img src="./Images/social.webp" alt="" aria-hidden="true">
+        <p>Follow us on <a href="#">Instagram</a></p>
+      </div>
+    </div>
+    <div class="footer__signup">
+      <p>Sign up to receive updates and 10% off your first purchase.</p>
+      <input type="email" name="email" id="email" placeholder="Email Address">
+      <button class="btn">sign up</button>
+    </div>
+    <div class="footer__links">
+      <ul class="footer__links-list">
+        <li class="footer__link"><a href="#">Shop</a></li>
+        <li class="footer__link"><a href="#">Journal</a></li>
+        <li class="footer__link"><a href="#">About</a></li>
+        <li class="footer__link"><a href="#">Contact</a></li>
+        <li class="footer__link"><a href="#">Shipping and Returns</a></li>
+        <li class="footer__link"><a href="#">Stocklists</a></li>
+      </ul>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
